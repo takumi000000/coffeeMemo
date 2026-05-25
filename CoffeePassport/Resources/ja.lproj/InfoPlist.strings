@@ -1,0 +1,3 @@
+"CFBundleDisplayName" = "Coffee Passport";
+"NSCameraUsageDescription" = "コーヒーの写真を記録に追加するため、カメラを使用します。";
+"NSPhotoLibraryUsageDescription" = "コーヒーの写真を記録に追加するため、写真ライブラリを使用します。";

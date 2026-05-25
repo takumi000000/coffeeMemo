@@ -1,0 +1,342 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		B10000000000000000000001 /* CoffeePassportApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = A10000000000000000000001 /* CoffeePassportApp.swift */; };
+		B10000000000000000000002 /* CoffeeEntry.swift in Sources */ = {isa = PBXBuildFile; fileRef = A10000000000000000000002 /* CoffeeEntry.swift */; };
+		B10000000000000000000003 /* OriginCountry.swift in Sources */ = {isa = PBXBuildFile; fileRef = A10000000000000000000003 /* OriginCountry.swift */; };
+		B10000000000000000000004 /* PhotoPolicy.swift in Sources */ = {isa = PBXBuildFile; fileRef = A10000000000000000000004 /* PhotoPolicy.swift */; };
+		B10000000000000000000005 /* PhotoStorage.swift in Sources */ = {isa = PBXBuildFile; fileRef = A10000000000000000000005 /* PhotoStorage.swift */; };
+		B10000000000000000000006 /* SubscriptionManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = A10000000000000000000006 /* SubscriptionManager.swift */; };
+		B10000000000000000000007 /* EntryListView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A10000000000000000000007 /* EntryListView.swift */; };
+		B10000000000000000000008 /* EntryEditorView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A10000000000000000000008 /* EntryEditorView.swift */; };
+		B10000000000000000000009 /* EntryDetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A10000000000000000000009 /* EntryDetailView.swift */; };
+		B10000000000000000000010 /* CameraPicker.swift in Sources */ = {isa = PBXBuildFile; fileRef = A10000000000000000000010 /* CameraPicker.swift */; };
+		B10000000000000000000011 /* GlobeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A10000000000000000000011 /* GlobeView.swift */; };
+		B10000000000000000000012 /* PremiumView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A10000000000000000000012 /* PremiumView.swift */; };
+		B10000000000000000000013 /* Theme.swift in Sources */ = {isa = PBXBuildFile; fileRef = A10000000000000000000013 /* Theme.swift */; };
+		B10000000000000000000014 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = A10000000000000000000014 /* Assets.xcassets */; };
+		B10000000000000000000015 /* Localizable.strings in Resources */ = {isa = PBXBuildFile; fileRef = A10000000000000000000018 /* Localizable.strings */; };
+		B10000000000000000000016 /* InfoPlist.strings in Resources */ = {isa = PBXBuildFile; fileRef = A10000000000000000000021 /* InfoPlist.strings */; };
+		B10000000000000000000017 /* PhotoPolicyTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = A10000000000000000000024 /* PhotoPolicyTests.swift */; };
+		B10000000000000000000018 /* CountryCatalogTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = A10000000000000000000025 /* CountryCatalogTests.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		E10000000000000000000001 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = D10000000000000000000001 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = D10000000000000000000002;
+			remoteInfo = CoffeePassport;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		A10000000000000000000001 /* CoffeePassportApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CoffeePassportApp.swift; sourceTree = "<group>"; };
+		A10000000000000000000002 /* CoffeeEntry.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CoffeeEntry.swift; sourceTree = "<group>"; };
+		A10000000000000000000003 /* OriginCountry.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OriginCountry.swift; sourceTree = "<group>"; };
+		A10000000000000000000004 /* PhotoPolicy.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PhotoPolicy.swift; sourceTree = "<group>"; };
+		A10000000000000000000005 /* PhotoStorage.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PhotoStorage.swift; sourceTree = "<group>"; };
+		A10000000000000000000006 /* SubscriptionManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SubscriptionManager.swift; sourceTree = "<group>"; };
+		A10000000000000000000007 /* EntryListView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EntryListView.swift; sourceTree = "<group>"; };
+		A10000000000000000000008 /* EntryEditorView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EntryEditorView.swift; sourceTree = "<group>"; };
+		A10000000000000000000009 /* EntryDetailView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EntryDetailView.swift; sourceTree = "<group>"; };
+		A10000000000000000000010 /* CameraPicker.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CameraPicker.swift; sourceTree = "<group>"; };
+		A10000000000000000000011 /* GlobeView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GlobeView.swift; sourceTree = "<group>"; };
+		A10000000000000000000012 /* PremiumView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PremiumView.swift; sourceTree = "<group>"; };
+		A10000000000000000000013 /* Theme.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Theme.swift; sourceTree = "<group>"; };
+		A10000000000000000000014 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		A10000000000000000000015 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		A10000000000000000000016 /* Japanese */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = Japanese; path = ja.lproj/Localizable.strings; sourceTree = "<group>"; };
+		A10000000000000000000017 /* English */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = English; path = en.lproj/Localizable.strings; sourceTree = "<group>"; };
+		A10000000000000000000019 /* Japanese */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = Japanese; path = ja.lproj/InfoPlist.strings; sourceTree = "<group>"; };
+		A10000000000000000000020 /* English */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = English; path = en.lproj/InfoPlist.strings; sourceTree = "<group>"; };
+		A10000000000000000000022 /* CoffeePassport.storekit */ = {isa = PBXFileReference; lastKnownFileType = text; path = CoffeePassport.storekit; sourceTree = "<group>"; };
+		A10000000000000000000024 /* PhotoPolicyTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PhotoPolicyTests.swift; sourceTree = "<group>"; };
+		A10000000000000000000025 /* CountryCatalogTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CountryCatalogTests.swift; sourceTree = "<group>"; };
+		A10000000000000000000030 /* Coffee Passport.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "Coffee Passport.app"; sourceTree = BUILT_PRODUCTS_DIR; };
+		A10000000000000000000031 /* CoffeePassportTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = CoffeePassportTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		F10000000000000000000001 /* Frameworks */ = {isa = PBXFrameworksBuildPhase; buildActionMask = 2147483647; files = (); runOnlyForDeploymentPostprocessing = 0; };
+		F10000000000000000000002 /* Frameworks */ = {isa = PBXFrameworksBuildPhase; buildActionMask = 2147483647; files = (); runOnlyForDeploymentPostprocessing = 0; };
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		G10000000000000000000001 = {
+			isa = PBXGroup;
+			children = (
+				G10000000000000000000002 /* CoffeePassport */,
+				G10000000000000000000007 /* CoffeePassportTests */,
+				G10000000000000000000008 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		G10000000000000000000002 /* CoffeePassport */ = {
+			isa = PBXGroup;
+			children = (
+				A10000000000000000000001 /* CoffeePassportApp.swift */,
+				G10000000000000000000003 /* Models */,
+				G10000000000000000000004 /* Services */,
+				G10000000000000000000005 /* Views */,
+				G10000000000000000000006 /* Resources */,
+			);
+			path = CoffeePassport;
+			sourceTree = "<group>";
+		};
+		G10000000000000000000003 /* Models */ = {
+			isa = PBXGroup;
+			children = (A10000000000000000000002 /* CoffeeEntry.swift */, A10000000000000000000003 /* OriginCountry.swift */, );
+			path = Models;
+			sourceTree = "<group>";
+		};
+		G10000000000000000000004 /* Services */ = {
+			isa = PBXGroup;
+			children = (A10000000000000000000004 /* PhotoPolicy.swift */, A10000000000000000000005 /* PhotoStorage.swift */, A10000000000000000000006 /* SubscriptionManager.swift */, );
+			path = Services;
+			sourceTree = "<group>";
+		};
+		G10000000000000000000005 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				A10000000000000000000007 /* EntryListView.swift */,
+				A10000000000000000000008 /* EntryEditorView.swift */,
+				A10000000000000000000009 /* EntryDetailView.swift */,
+				A10000000000000000000010 /* CameraPicker.swift */,
+				A10000000000000000000011 /* GlobeView.swift */,
+				A10000000000000000000012 /* PremiumView.swift */,
+				A10000000000000000000013 /* Theme.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		G10000000000000000000006 /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				A10000000000000000000014 /* Assets.xcassets */,
+				A10000000000000000000015 /* Info.plist */,
+				A10000000000000000000018 /* Localizable.strings */,
+				A10000000000000000000021 /* InfoPlist.strings */,
+				A10000000000000000000022 /* CoffeePassport.storekit */,
+			);
+			path = Resources;
+			sourceTree = "<group>";
+		};
+		G10000000000000000000007 /* CoffeePassportTests */ = {
+			isa = PBXGroup;
+			children = (A10000000000000000000024 /* PhotoPolicyTests.swift */, A10000000000000000000025 /* CountryCatalogTests.swift */, );
+			path = CoffeePassportTests;
+			sourceTree = "<group>";
+		};
+		G10000000000000000000008 /* Products */ = {
+			isa = PBXGroup;
+			children = (A10000000000000000000030 /* Coffee Passport.app */, A10000000000000000000031 /* CoffeePassportTests.xctest */, );
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		D10000000000000000000002 /* CoffeePassport */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = C10000000000000000000002 /* Build configuration list for PBXNativeTarget "CoffeePassport" */;
+			buildPhases = (
+				S10000000000000000000001 /* Sources */,
+				F10000000000000000000001 /* Frameworks */,
+				R10000000000000000000001 /* Resources */,
+			);
+			buildRules = ();
+			dependencies = ();
+			name = CoffeePassport;
+			productName = CoffeePassport;
+			productReference = A10000000000000000000030 /* Coffee Passport.app */;
+			productType = "com.apple.product-type.application";
+		};
+		D10000000000000000000003 /* CoffeePassportTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = C10000000000000000000003 /* Build configuration list for PBXNativeTarget "CoffeePassportTests" */;
+			buildPhases = (
+				S10000000000000000000002 /* Sources */,
+				F10000000000000000000002 /* Frameworks */,
+				R10000000000000000000002 /* Resources */,
+			);
+			buildRules = ();
+			dependencies = (E10000000000000000000002 /* PBXTargetDependency */, );
+			name = CoffeePassportTests;
+			productName = CoffeePassportTests;
+			productReference = A10000000000000000000031 /* CoffeePassportTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		D10000000000000000000001 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastSwiftUpdateCheck = 1600;
+				LastUpgradeCheck = 1600;
+				TargetAttributes = {
+					D10000000000000000000002 = {CreatedOnToolsVersion = 16.0; };
+					D10000000000000000000003 = {CreatedOnToolsVersion = 16.0; TestTargetID = D10000000000000000000002; };
+				};
+			};
+			buildConfigurationList = C10000000000000000000001 /* Build configuration list for PBXProject "CoffeePassport" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = ja;
+			hasScannedForEncodings = 0;
+			knownRegions = (ja, en, Base, );
+			mainGroup = G10000000000000000000001;
+			productRefGroup = G10000000000000000000008 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (D10000000000000000000002 /* CoffeePassport */, D10000000000000000000003 /* CoffeePassportTests */, );
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		R10000000000000000000001 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				B10000000000000000000014 /* Assets.xcassets in Resources */,
+				B10000000000000000000015 /* Localizable.strings in Resources */,
+				B10000000000000000000016 /* InfoPlist.strings in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		R10000000000000000000002 /* Resources */ = {isa = PBXResourcesBuildPhase; buildActionMask = 2147483647; files = (); runOnlyForDeploymentPostprocessing = 0; };
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		S10000000000000000000001 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				B10000000000000000000001 /* CoffeePassportApp.swift in Sources */,
+				B10000000000000000000002 /* CoffeeEntry.swift in Sources */,
+				B10000000000000000000003 /* OriginCountry.swift in Sources */,
+				B10000000000000000000004 /* PhotoPolicy.swift in Sources */,
+				B10000000000000000000005 /* PhotoStorage.swift in Sources */,
+				B10000000000000000000006 /* SubscriptionManager.swift in Sources */,
+				B10000000000000000000007 /* EntryListView.swift in Sources */,
+				B10000000000000000000008 /* EntryEditorView.swift in Sources */,
+				B10000000000000000000009 /* EntryDetailView.swift in Sources */,
+				B10000000000000000000010 /* CameraPicker.swift in Sources */,
+				B10000000000000000000011 /* GlobeView.swift in Sources */,
+				B10000000000000000000012 /* PremiumView.swift in Sources */,
+				B10000000000000000000013 /* Theme.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		S10000000000000000000002 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (B10000000000000000000017 /* PhotoPolicyTests.swift in Sources */, B10000000000000000000018 /* CountryCatalogTests.swift in Sources */, );
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		E10000000000000000000002 /* PBXTargetDependency */ = {isa = PBXTargetDependency; target = D10000000000000000000002 /* CoffeePassport */; targetProxy = E10000000000000000000001 /* PBXContainerItemProxy */; };
+/* End PBXTargetDependency section */
+
+/* Begin PBXVariantGroup section */
+		A10000000000000000000018 /* Localizable.strings */ = {isa = PBXVariantGroup; children = (A10000000000000000000016 /* Japanese */, A10000000000000000000017 /* English */, ); name = Localizable.strings; sourceTree = "<group>"; };
+		A10000000000000000000021 /* InfoPlist.strings */ = {isa = PBXVariantGroup; children = (A10000000000000000000019 /* Japanese */, A10000000000000000000020 /* English */, ); name = InfoPlist.strings; sourceTree = "<group>"; };
+/* End PBXVariantGroup section */
+
+/* Begin XCBuildConfiguration section */
+		C10000000000000000000010 /* Debug */ = {isa = XCBuildConfiguration; buildSettings = {CLANG_ENABLE_MODULES = YES; IPHONEOS_DEPLOYMENT_TARGET = 17.0; SDKROOT = iphoneos; SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)"; SWIFT_OPTIMIZATION_LEVEL = "-Onone"; SWIFT_VERSION = 5.0; }; name = Debug; };
+		C10000000000000000000011 /* Release */ = {isa = XCBuildConfiguration; buildSettings = {CLANG_ENABLE_MODULES = YES; IPHONEOS_DEPLOYMENT_TARGET = 17.0; SDKROOT = iphoneos; SWIFT_COMPILATION_MODE = wholemodule; SWIFT_OPTIMIZATION_LEVEL = "-O"; SWIFT_VERSION = 5.0; }; name = Release; };
+		C10000000000000000000012 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = CoffeePassport/Resources/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks";
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.CoffeePassport;
+				PRODUCT_NAME = "Coffee Passport";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		C10000000000000000000013 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = CoffeePassport/Resources/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks";
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.CoffeePassport;
+				PRODUCT_NAME = "Coffee Passport";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+		C10000000000000000000014 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.CoffeePassportTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Coffee Passport.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/Coffee Passport";
+			};
+			name = Debug;
+		};
+		C10000000000000000000015 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.CoffeePassportTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Coffee Passport.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/Coffee Passport";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		C10000000000000000000001 /* Build configuration list for PBXProject "CoffeePassport" */ = {isa = XCConfigurationList; buildConfigurations = (C10000000000000000000010 /* Debug */, C10000000000000000000011 /* Release */, ); defaultConfigurationIsVisible = 0; defaultConfigurationName = Release; };
+		C10000000000000000000002 /* Build configuration list for PBXNativeTarget "CoffeePassport" */ = {isa = XCConfigurationList; buildConfigurations = (C10000000000000000000012 /* Debug */, C10000000000000000000013 /* Release */, ); defaultConfigurationIsVisible = 0; defaultConfigurationName = Release; };
+		C10000000000000000000003 /* Build configuration list for PBXNativeTarget "CoffeePassportTests" */ = {isa = XCConfigurationList; buildConfigurations = (C10000000000000000000014 /* Debug */, C10000000000000000000015 /* Release */, ); defaultConfigurationIsVisible = 0; defaultConfigurationName = Release; };
+/* End XCConfigurationList section */
+	};
+	rootObject = D10000000000000000000001 /* Project object */;
+}

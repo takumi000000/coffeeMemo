@@ -1,0 +1,65 @@
+{
+  "identifier" : "0C53BC49-6732-4CF3-99F8-0B33D93F6C82",
+  "nonRenewingSubscriptions" : [],
+  "products" : [],
+  "settings" : {
+    "_applicationInternalID" : "1234567890",
+    "_developerTeamID" : "",
+    "_failTransactionsEnabled" : false,
+    "_locale" : "ja_JP",
+    "_storefront" : "JPN",
+    "_storeKitErrors" : [],
+    "_subscriptionBillingGracePeriodEnabled" : true,
+    "_subscriptionBillingGracePeriodLength" : 3
+  },
+  "subscriptionGroups" : [
+    {
+      "id" : "D90FC42D-C0DB-4B7C-877D-D42C50BEB532",
+      "localizations" : [
+        {
+          "description" : "写真の追加保存と産地ガイドを楽しめます。",
+          "displayName" : "Coffee Passport Premium",
+          "locale" : "ja_JP"
+        },
+        {
+          "description" : "Save more photos and explore origin guides.",
+          "displayName" : "Coffee Passport Premium",
+          "locale" : "en_US"
+        }
+      ],
+      "name" : "Coffee Passport Premium",
+      "subscriptions" : [
+        {
+          "adHocOffers" : [],
+          "codeOffers" : [],
+          "displayPrice" : "100",
+          "familyShareable" : false,
+          "groupNumber" : 1,
+          "internalID" : "5D54C132-0015-46C0-A616-D863B3173AE1",
+          "introductoryOffer" : null,
+          "localizations" : [
+            {
+              "description" : "写真を最大10枚保存し、四半期更新の産地ガイドを閲覧できます。",
+              "displayName" : "プレミアム月額プラン",
+              "locale" : "ja_JP"
+            },
+            {
+              "description" : "Save up to 10 photos and read quarterly-expanded origin guides.",
+              "displayName" : "Premium Monthly",
+              "locale" : "en_US"
+            }
+          ],
+          "productID" : "coffee_passport_premium_monthly",
+          "recurringSubscriptionPeriod" : "P1M",
+          "referenceName" : "Premium Monthly",
+          "subscriptionGroupID" : "D90FC42D-C0DB-4B7C-877D-D42C50BEB532",
+          "type" : "RecurringSubscription"
+        }
+      ]
+    }
+  ],
+  "version" : {
+    "major" : 4,
+    "minor" : 0
+  }
+}
